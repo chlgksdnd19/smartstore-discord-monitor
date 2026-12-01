@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "failureCount": 1,
-  "heartbeatMonth": "2026-11",
+  "heartbeatMonth": "2026-12",
   "products": {
     "13694259754": {
       "id": "13694259754",
@@ -1408,7 +1408,7 @@
       "id": "13771764004",
       "url": "https://smartstore.naver.com/lottegm42/products/13771764004",
       "name": "[반스] 남여공용 프리미엄 어센틱 44 오버페인트 VN000D9NJVY 스니커즈",
-      "currentPrice": 83300,
+      "currentPrice": 71400,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -1416,21 +1416,21 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20260922_298/1790062689729tSGr3_JPEG/12615970810483888_807296192.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-01T11:16:00.642Z"
     },
     "13771757586": {
       "id": "13771757586",
       "url": "https://smartstore.naver.com/lottegm42/products/13771757586",
       "name": "[반스] 남여공용 프리미엄 어센틱 44 오버페인트 VN000D9NBKA 스니커즈",
-      "currentPrice": 83300,
+      "currentPrice": 71400,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_180/1790062136863G9AM8_JPEG/40422409839779614_2029567499.jpeg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_180/1790062136863G9AM8_JPEG/40422409839779614_2029567499.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-01T11:16:00.642Z"
     },
     "13771603635": {
       "id": "13771603635",
@@ -1442,7 +1442,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_84/1790055809463uehAP_JPEG/52519268558666800_94598393.jpeg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_84/1790055809463uehAP_JPEG/52519268558666800_94598393.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-09-22T10:14:21.734Z"
     },
@@ -1456,7 +1456,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_12/1790055501009nhVMn_JPEG/8489183106701322_1685657370.jpeg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_12/1790055501009nhVMn_JPEG/8489183106701322_1685657370.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-09-22T10:14:21.734Z"
     },
@@ -1470,7 +1470,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_171/1790055160677utOls_JPEG/45640188615985879_1247493654.jpeg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_171/1790055160677utOls_JPEG/45640188615985879_1247493654.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-09-22T10:14:21.734Z"
     },
@@ -1577,20 +1577,20 @@
       "url": "https://smartstore.naver.com/lottegm42/products/13774230731",
       "name": "[반스] 키즈 올드스쿨 벨크로 검솔 VN000CYAGSF 스니커즈",
       "currentPrice": 2500,
-      "originalPrice": 41300,
-      "discountRate": 94,
+      "originalPrice": 35400,
+      "discountRate": 93,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_68/1790223989656A6bWw_JPEG/124356822767511062_1206460008.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
-      "lastChangedAt": "2026-11-23T03:16:03.605Z"
+      "lastChangedAt": "2026-12-01T11:16:00.642Z"
     },
     "13774225156": {
       "id": "13774225156",
       "url": "https://smartstore.naver.com/lottegm42/products/13774225156",
       "name": "[반스] 남여공용 올드스쿨 검솔 VN000EDYIC2 스니커즈",
-      "currentPrice": 59500,
+      "currentPrice": 51000,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -1598,13 +1598,13 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_21/17902235500146Tvu7_JPEG/38861581110479659_367915216.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-01T11:16:00.642Z"
     },
     "13774218967": {
       "id": "13774218967",
       "url": "https://smartstore.naver.com/lottegm42/products/13774218967",
       "name": "[반스] 남여공용 올드스쿨 컬러 띠어리 VN000EDYH2D 스니커즈",
-      "currentPrice": 59500,
+      "currentPrice": 51000,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -1612,21 +1612,21 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_167/1790223255011aX6MI_JPEG/124356126088194796_2111799228.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-01T11:16:00.642Z"
     },
     "13774214776": {
       "id": "13774214776",
       "url": "https://smartstore.naver.com/lottegm42/products/13774214776",
       "name": "[반스] 남여공용 클래식 슬립온 컬러띠어리 체커보드 VN000D6YH2D 스니커즈",
-      "currentPrice": 52500,
-      "originalPrice": 48000,
-      "discountRate": 95,
+      "currentPrice": 2500,
+      "originalPrice": 45000,
+      "discountRate": 94,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_207/179022293624717LOu_JPEG/124355807321922288_242060784.jpeg?type=f640_webp",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-01T11:16:00.642Z"
     },
     "13788315907": {
       "id": "13788315907",
@@ -2052,7 +2052,7 @@
       "id": "13860338848",
       "url": "https://smartstore.naver.com/lottegm42/products/13860338848",
       "name": "[반스] 남여공용 올드스쿨 검솔 VN000Z6TICA 스니커즈",
-      "currentPrice": 59500,
+      "currentPrice": 51000,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -2060,7 +2060,7 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20261108_16/1794111182772a8CYp_JPEG/48547195856309281_1359034549.jpeg?type=f640_webp",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
-      "lastChangedAt": "2026-11-08T09:12:52.497Z"
+      "lastChangedAt": "2026-12-01T11:16:00.642Z"
     },
     "13864819290": {
       "id": "13864819290",
@@ -2875,6 +2875,6 @@
       "lastChangedAt": "2026-11-29T18:50:51.060Z"
     }
   },
-  "lastErrorAt": "2026-11-30T22:46:24.982Z",
+  "lastErrorAt": "2026-12-01T11:16:00.854Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
