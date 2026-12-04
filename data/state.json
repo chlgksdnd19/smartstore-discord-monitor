@@ -1288,7 +1288,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260915_3/17894438694431BBV1_JPEG/80153643512291160_1761296438.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260915_69/1789443857227NbHJ1_JPEG/37998742070810498_1657866522.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-15T05:27:01.245Z",
       "lastChangedAt": "2026-09-15T05:27:01.245Z"
     },
@@ -1296,15 +1296,15 @@
       "id": "13761908714",
       "url": "https://smartstore.naver.com/lottegm42/products/13761908714",
       "name": "[반스] 남여공용 어센틱 스플래터 VN000D7YBMV 스니커즈",
-      "currentPrice": 75000,
-      "originalPrice": null,
-      "discountRate": null,
+      "currentPrice": 2500,
+      "originalPrice": 48000,
+      "discountRate": 95,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260915_26/1789443559132cVeBM_JPEG/123576329865698069_450020196.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260915_239/1789443545879k6N6J_JPEG/36184949964657356_1989250814.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-15T05:27:01.245Z",
-      "lastChangedAt": "2026-09-15T05:27:01.245Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13761904081": {
       "id": "13761904081",
@@ -1330,7 +1330,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260916_203/1789550283531lSygj_JPEG/123683224295269087_627056942.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_239/17895502706279zWWy_JPEG/123683118370679470_980666162.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-16T13:03:00.875Z",
       "lastChangedAt": "2026-09-16T13:03:00.875Z"
     },
@@ -1338,49 +1338,49 @@
       "id": "13764279996",
       "url": "https://smartstore.naver.com/lottegm42/products/13764279996",
       "name": "[반스] 남여공용 프리미엄 어센틱 44 아카이브 VN000DB8CYK 스니커즈",
-      "currentPrice": 80500,
+      "currentPrice": 55200,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260916_18/17895499055947kQGi_JPEG/99698355351047730_1817702345.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_68/1789549892249A3ynE_JPEG/20323840343627185_423266930.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-16T13:03:00.875Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13764267331": {
       "id": "13764267331",
       "url": "https://smartstore.naver.com/lottegm42/products/13764267331",
       "name": "[반스] 남여공용 어센틱 사이드월 프린트 VN000Z74CCZ 스니커즈",
-      "currentPrice": 52500,
-      "originalPrice": 48000,
-      "discountRate": 95,
+      "currentPrice": 2500,
+      "originalPrice": 36000,
+      "discountRate": 93,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260916_297/17895496652818VK65_JPEG/123682498737119856_1670162512.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_262/1789549653651xYuPG_JPEG/125646841578575353_2051415224.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-16T13:03:00.875Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13764259467": {
       "id": "13764259467",
       "url": "https://smartstore.naver.com/lottegm42/products/13764259467",
       "name": "[반스] 남여공용 어센틱 사이드월 프린트 VN000Z7410Z 스니커즈",
-      "currentPrice": 52500,
-      "originalPrice": 48000,
-      "discountRate": 95,
+      "currentPrice": 2500,
+      "originalPrice": 36000,
+      "discountRate": 93,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260916_3/17895493345851fMg2_JPEG/134879010405355746_816646088.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_289/1789549321038TbTTH_JPEG/31991513543717017_1367441342.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-16T13:03:00.875Z",
-      "lastChangedAt": "2026-10-25T09:25:31.191Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13771579041": {
       "id": "13771579041",
       "url": "https://smartstore.naver.com/lottegm42/products/13771579041",
       "name": "[반스] 남여공용 클래식 슬립온 체커보드 VN000DAH1KP 스니커즈",
-      "currentPrice": 63200,
+      "currentPrice": 50560,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -1388,21 +1388,21 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20260922_251/1790054655516rSAqU_JPEG/3483094549815993_1978719746.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-22T05:28:19.677Z",
-      "lastChangedAt": "2026-10-10T09:03:57.361Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13771567471": {
       "id": "13771567471",
       "url": "https://smartstore.naver.com/lottegm42/products/13771567471",
       "name": "[반스] 남여공용 클래식 슬립온 체커보드 VN000DAHRDB 스니커즈",
-      "currentPrice": 63200,
+      "currentPrice": 50560,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_225/1790054276394PDkI0_JPEG/56240103818293184_1479626571.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_61/1790054262610ME8fw_JPEG/31435663411802186_609724355.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-22T05:28:19.677Z",
-      "lastChangedAt": "2026-10-10T09:03:57.361Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13771764004": {
       "id": "13771764004",
@@ -1414,7 +1414,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_298/1790062689729tSGr3_JPEG/12615970810483888_807296192.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_298/1790062689729tSGr3_JPEG/12615970810483888_807296192.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1428,7 +1428,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_180/1790062136863G9AM8_JPEG/40422409839779614_2029567499.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_180/1790062136863G9AM8_JPEG/40422409839779614_2029567499.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1442,7 +1442,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_84/1790055809463uehAP_JPEG/52519268558666800_94598393.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_84/1790055809463uehAP_JPEG/52519268558666800_94598393.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-09-22T10:14:21.734Z"
     },
@@ -1456,7 +1456,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_12/1790055501009nhVMn_JPEG/8489183106701322_1685657370.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_12/1790055501009nhVMn_JPEG/8489183106701322_1685657370.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-09-22T10:14:21.734Z"
     },
@@ -1470,7 +1470,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260922_171/1790055160677utOls_JPEG/45640188615985879_1247493654.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_171/1790055160677utOls_JPEG/45640188615985879_1247493654.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-22T10:14:21.734Z",
       "lastChangedAt": "2026-09-22T10:14:21.734Z"
     },
@@ -1526,7 +1526,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261006_142/1791276659661htkEF_JPEG/125409591875296619_943933522.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261006_142/1791276659661htkEF_JPEG/125409591875296619_943933522.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-23T12:20:07.139Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1582,7 +1582,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260924_68/1790223989656A6bWw_JPEG/124356822767511062_1206460008.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260924_68/1790223989656A6bWw_JPEG/124356822767511062_1206460008.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1596,7 +1596,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260924_21/17902235500146Tvu7_JPEG/38861581110479659_367915216.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260924_21/17902235500146Tvu7_JPEG/38861581110479659_367915216.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1610,7 +1610,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260924_167/1790223255011aX6MI_JPEG/124356126088194796_2111799228.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260924_167/1790223255011aX6MI_JPEG/124356126088194796_2111799228.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1624,7 +1624,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260924_207/179022293624717LOu_JPEG/124355807321922288_242060784.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260924_207/179022293624717LOu_JPEG/124355807321922288_242060784.jpeg?type=f750_974",
       "firstSeenAt": "2026-09-24T06:16:18.735Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1638,7 +1638,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261003_7/1791003730376drSTX_JPEG/125136583454344450_499545407.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261003_7/1791003730376drSTX_JPEG/125136583454344450_499545407.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-03T06:29:15.808Z",
       "lastChangedAt": "2026-10-03T06:29:15.808Z"
     },
@@ -1652,7 +1652,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261003_271/1791003266370TRLUe_JPEG/125136119483163258_1677755589.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261003_271/1791003266370TRLUe_JPEG/125136119483163258_1677755589.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-03T06:29:15.808Z",
       "lastChangedAt": "2026-10-03T06:29:15.808Z"
     },
@@ -1666,7 +1666,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261003_27/1791002695783WPCAx_JPEG/125135523921852284_1931401312.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261003_27/1791002695783WPCAx_JPEG/125135523921852284_1931401312.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-03T06:29:15.808Z",
       "lastChangedAt": "2026-10-03T06:29:15.808Z"
     },
@@ -1680,7 +1680,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261012_146/17918000118715PuL8_JPEG/125932944138542208_1756373032.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261012_146/17918000118715PuL8_JPEG/125932944138542208_1756373032.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-12T17:47:32.232Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1708,7 +1708,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261016_63/1792127412459f4blQ_JPEG/17894186509994603_453077472.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261016_63/1792127412459f4blQ_JPEG/17894186509994603_453077472.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-16T05:52:28.376Z",
       "lastChangedAt": "2026-10-16T05:52:28.376Z"
     },
@@ -1722,7 +1722,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261016_91/1792126920703nOw3w_JPEG/126259822834860008_1586541125.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261016_91/1792126920703nOw3w_JPEG/126259822834860008_1586541125.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-16T05:52:28.376Z",
       "lastChangedAt": "2026-10-16T05:52:28.376Z"
     },
@@ -1736,7 +1736,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261017_132/17922228123467TKCv_JPEG/68710120421955446_527157569.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261017_132/17922228123467TKCv_JPEG/68710120421955446_527157569.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-17T10:44:57.069Z",
       "lastChangedAt": "2026-10-17T10:44:57.069Z"
     },
@@ -1750,7 +1750,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261020_145/1792472354173kSVD1_JPEG/14014701944413194_1698885833.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261020_145/1792472354173kSVD1_JPEG/14014701944413194_1698885833.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-20T06:43:58.028Z",
       "lastChangedAt": "2026-11-23T03:16:03.605Z"
     },
@@ -1764,7 +1764,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261020_44/1792471650420fEUw6_JPEG/57196206553317837_320387127.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261020_44/1792471650420fEUw6_JPEG/57196206553317837_320387127.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-20T06:43:58.028Z",
       "lastChangedAt": "2026-10-20T06:43:58.028Z"
     },
@@ -1778,7 +1778,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261025_258/17929103976702Cjsg_JPEG/1055934649792067_1219722203.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261025_258/17929103976702Cjsg_JPEG/1055934649792067_1219722203.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-25T09:25:31.191Z",
       "lastChangedAt": "2026-10-25T09:25:31.191Z"
     },
@@ -1792,7 +1792,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261025_294/1792910034956M0LHD_JPEG/1055571909654060_529898486.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261025_294/1792910034956M0LHD_JPEG/1055571909654060_529898486.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-25T09:25:31.191Z",
       "lastChangedAt": "2026-10-25T09:25:31.191Z"
     },
@@ -1806,7 +1806,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_18/17930790619718mRAv_JPEG/56057589573396618_1839315539.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_18/17930790619718mRAv_JPEG/56057589573396618_1839315539.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T05:40:40.078Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -1820,7 +1820,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_103/1793081713962r67iX_JPEG/127214527236916384_214710026.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_103/1793081713962r67iX_JPEG/127214527236916384_214710026.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-10-27T11:00:40.554Z"
     },
@@ -1834,7 +1834,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_177/1793081416035uryl6_JPEG/87195638949230857_2141392233.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_177/1793081416035uryl6_JPEG/87195638949230857_2141392233.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-10-27T11:00:40.554Z"
     },
@@ -1848,7 +1848,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_269/179308114160569LLg_JPEG/57805697681237285_386978482.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_269/179308114160569LLg_JPEG/57805697681237285_386978482.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-10-27T11:00:40.554Z"
     },
@@ -1862,7 +1862,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_257/17930808086707drc4_JPEG/56059336311945713_1217627426.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_257/17930808086707drc4_JPEG/56059336311945713_1217627426.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-10-27T11:00:40.554Z"
     },
@@ -1876,7 +1876,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_136/1793080358130hJqN0_JPEG/1225895110272784_1935614433.jpg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_136/1793080358130hJqN0_JPEG/1225895110272784_1935614433.jpg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-10-27T11:00:40.554Z"
     },
@@ -1890,7 +1890,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_197/1793079497288mq2OL_JPEG/7316092381146646_1725998566.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_197/1793079497288mq2OL_JPEG/7316092381146646_1725998566.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-10-27T11:00:40.554Z"
     },
@@ -1904,7 +1904,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252404380qEvVk_JPEG/7962303137502928_1384370288.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252404380qEvVk_JPEG/7962303137502928_1384370288.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-29T07:13:40.237Z",
       "lastChangedAt": "2026-10-29T07:13:40.237Z"
     },
@@ -1918,7 +1918,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252134388sd3a3_JPEG/121576957240757934_959985732.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252134388sd3a3_JPEG/121576957240757934_959985732.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-29T07:13:40.237Z",
       "lastChangedAt": "2026-10-29T07:13:40.237Z"
     },
@@ -1932,7 +1932,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261029_172/1793251641705OR9FR_JPEG/127384461822972550_1908415926.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261029_172/1793251641705OR9FR_JPEG/127384461822972550_1908415926.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-29T07:13:40.237Z",
       "lastChangedAt": "2026-10-29T07:13:40.237Z"
     },
@@ -1946,7 +1946,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_39/1794297352243sJJek_JPEG/6007394300931699_300160554.jpg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_39/1794297352243sJJek_JPEG/6007394300931699_300160554.jpg?type=f750_974",
       "firstSeenAt": "2026-11-02T10:04:44.376Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -2016,7 +2016,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_293/1794112912554uH363_JPEG/74098271549728869_1910338706.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_293/1794112912554uH363_JPEG/74098271549728869_1910338706.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-11-08T09:12:52.497Z"
     },
@@ -2030,7 +2030,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_231/1794112490265dCFSb_JPEG/128245392404105227_193715980.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_231/1794112490265dCFSb_JPEG/128245392404105227_193715980.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-11-08T09:12:52.497Z"
     },
@@ -2044,7 +2044,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_6/1794111638584xHlRr_JPEG/45684275681267741_1486887255.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_6/1794111638584xHlRr_JPEG/45684275681267741_1486887255.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-11-08T09:12:52.497Z"
     },
@@ -2058,7 +2058,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_16/1794111182772a8CYp_JPEG/48547195856309281_1359034549.jpeg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_16/1794111182772a8CYp_JPEG/48547195856309281_1359034549.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-12-03T11:24:35.983Z"
     },
@@ -2072,7 +2072,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_170/1794298875244kWjY9_JPEG/74876429890869379_1442835355.jpg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_170/1794298875244kWjY9_JPEG/74876429890869379_1442835355.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-11-10T11:51:44.892Z"
     },
@@ -2086,7 +2086,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_5/1794298474944KD58J_JPEG/26270096619135837_827074454.jpg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_5/1794298474944KD58J_JPEG/26270096619135837_827074454.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-11-23T03:16:03.605Z"
     },
@@ -2100,7 +2100,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_290/17942981900529YORW_JPEG/15658641139448674_975045959.jpg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_290/17942981900529YORW_JPEG/15658641139448674_975045959.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-11-10T11:51:44.892Z"
     },
@@ -2114,7 +2114,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_196/1794298021470o0dvm_JPEG/23338592231801567_1200201673.jpg?type=f640_webp",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_196/1794298021470o0dvm_JPEG/23338592231801567_1200201673.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-11-10T11:51:44.892Z"
     },
@@ -2122,7 +2122,7 @@
       "id": "13180671429",
       "url": "https://smartstore.naver.com/lottegm42/products/13180671429",
       "name": "[반스] 남여공용 올드스쿨 뮬 VN0A3MUS6BT 스니커즈",
-      "currentPrice": 68000,
+      "currentPrice": 54400,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -2130,7 +2130,7 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20260228_278/1772251795951MYuq0_JPEG/106384568182608047_269622646.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13213050619": {
       "id": "13213050619",
@@ -2178,29 +2178,29 @@
       "id": "13783564790",
       "url": "https://smartstore.naver.com/lottegm42/products/13783564790",
       "name": "[반스] 남여공용 올드스쿨 코듀로이 VN0005UFBRO 스니커즈",
-      "currentPrice": 53400,
-      "originalPrice": 53400,
+      "currentPrice": 42720,
+      "originalPrice": 42720,
       "discountRate": 0,
-      "stockQuantity": 15,
+      "stockQuantity": 24,
       "soldOut": false,
-      "stockStatus": "15개",
+      "stockStatus": "24개",
       "imageUrl": "https://shop-phinf.pstatic.net/20261110_39/1794297352243sJJek_JPEG/6007394300931699_300160554.jpg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13713258355": {
       "id": "13713258355",
       "url": "https://smartstore.naver.com/lottegm42/products/13713258355",
       "name": "[반스] 남여공용 올드스쿨 컬러 띠어리 VN000EDYH2D 스니커즈",
-      "currentPrice": 59500,
-      "originalPrice": 59500,
+      "currentPrice": 40800,
+      "originalPrice": 40800,
       "discountRate": 0,
-      "stockQuantity": 6,
+      "stockQuantity": 5,
       "soldOut": false,
-      "stockStatus": "6개",
+      "stockStatus": "5개",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_167/1790223255011aX6MI_JPEG/124356126088194796_2111799228.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13688059311": {
       "id": "13688059311",
@@ -2360,15 +2360,15 @@
       "id": "13798766765",
       "url": "https://smartstore.naver.com/lottegm42/products/13798766765",
       "name": "[반스] 남여공용 올드스쿨 검솔 VN000Z6TICA 스니커즈",
-      "currentPrice": 59500,
-      "originalPrice": 59500,
+      "currentPrice": 40800,
+      "originalPrice": 40800,
       "discountRate": 0,
-      "stockQuantity": 6,
+      "stockQuantity": 7,
       "soldOut": false,
-      "stockStatus": "6개",
+      "stockStatus": "7개",
       "imageUrl": "https://shop-phinf.pstatic.net/20261108_16/1794111182772a8CYp_JPEG/48547195856309281_1359034549.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13783525237": {
       "id": "13783525237",
@@ -2542,15 +2542,15 @@
       "id": "13773093961",
       "url": "https://smartstore.naver.com/lottegm42/products/13773093961",
       "name": "[반스] 남여공용 올드스쿨 투 톤 VN000D7Z85T 스니커즈",
-      "currentPrice": 53400,
-      "originalPrice": 53400,
+      "currentPrice": 42720,
+      "originalPrice": 42720,
       "discountRate": 0,
       "stockQuantity": 2,
       "soldOut": false,
       "stockStatus": "2개",
       "imageUrl": "https://shop-phinf.pstatic.net/20261027_18/17930790619718mRAv_JPEG/56057589573396618_1839315539.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13770014064": {
       "id": "13770014064",
@@ -2654,15 +2654,15 @@
       "id": "13745416033",
       "url": "https://smartstore.naver.com/lottegm42/products/13745416033",
       "name": "[반스] 남여공용 올드스쿨 체커보드 VN000Z901KP 스니커즈",
-      "currentPrice": 76000,
-      "originalPrice": 76000,
+      "currentPrice": 60800,
+      "originalPrice": 60800,
       "discountRate": 0,
       "stockQuantity": 12,
       "soldOut": false,
       "stockStatus": "12개",
       "imageUrl": "https://shop-phinf.pstatic.net/20261012_146/17918000118715PuL8_JPEG/125932944138542208_1756373032.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13727247386": {
       "id": "13727247386",
@@ -2710,57 +2710,57 @@
       "id": "13713269945",
       "url": "https://smartstore.naver.com/lottegm42/products/13713269945",
       "name": "[반스] 키즈 올드스쿨 벨크로 검솔 VN000CYAGSF 스니커즈",
-      "currentPrice": 41300,
-      "originalPrice": 41300,
+      "currentPrice": 28320,
+      "originalPrice": 28320,
       "discountRate": 0,
-      "stockQuantity": 4,
+      "stockQuantity": 3,
       "soldOut": false,
-      "stockStatus": "4개",
+      "stockStatus": "3개",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_68/1790223989656A6bWw_JPEG/124356822767511062_1206460008.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13713264447": {
       "id": "13713264447",
       "url": "https://smartstore.naver.com/lottegm42/products/13713264447",
       "name": "[반스] 남여공용 올드스쿨 검솔 VN000EDYIC2 스니커즈",
-      "currentPrice": 59500,
-      "originalPrice": 59500,
+      "currentPrice": 40800,
+      "originalPrice": 40800,
       "discountRate": 0,
       "stockQuantity": 9,
       "soldOut": false,
       "stockStatus": "9개",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_21/17902235500146Tvu7_JPEG/38861581110479659_367915216.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13713254236": {
       "id": "13713254236",
       "url": "https://smartstore.naver.com/lottegm42/products/13713254236",
       "name": "[반스] 남여공용 클래식 슬립온 컬러띠어리 체커보드 VN000D6YH2D 스니커즈",
-      "currentPrice": 52500,
-      "originalPrice": 52500,
+      "currentPrice": 36000,
+      "originalPrice": 36000,
       "discountRate": 0,
-      "stockQuantity": 16,
+      "stockQuantity": 15,
       "soldOut": false,
-      "stockStatus": "16개",
+      "stockStatus": "15개",
       "imageUrl": "https://shop-phinf.pstatic.net/20260924_207/179022293624717LOu_JPEG/124355807321922288_242060784.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13712162642": {
       "id": "13712162642",
       "url": "https://smartstore.naver.com/lottegm42/products/13712162642",
       "name": "[반스] 남여공용 Lx 프리미엄 올드스쿨 번트 골드 VN000D9JEMJ 스니커즈",
-      "currentPrice": 65400,
-      "originalPrice": 65400,
+      "currentPrice": 52320,
+      "originalPrice": 52320,
       "discountRate": 0,
-      "stockQuantity": 38,
+      "stockQuantity": 36,
       "soldOut": false,
-      "stockStatus": "38개",
+      "stockStatus": "36개",
       "imageUrl": "https://shop-phinf.pstatic.net/20261006_142/1791276659661htkEF_JPEG/125409591875296619_943933522.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13712084304": {
       "id": "13712084304",
@@ -2780,29 +2780,29 @@
       "id": "13710830376",
       "url": "https://smartstore.naver.com/lottegm42/products/13710830376",
       "name": "[반스] 남여공용 프리미엄 어센틱 44 오버페인트 VN000D9NJVY 스니커즈",
-      "currentPrice": 83300,
-      "originalPrice": 83300,
+      "currentPrice": 57120,
+      "originalPrice": 57120,
       "discountRate": 0,
       "stockQuantity": 13,
       "soldOut": false,
       "stockStatus": "13개",
       "imageUrl": "https://shop-phinf.pstatic.net/20260922_298/1790062689729tSGr3_JPEG/12615970810483888_807296192.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13710824036": {
       "id": "13710824036",
       "url": "https://smartstore.naver.com/lottegm42/products/13710824036",
       "name": "[반스] 남여공용 프리미엄 어센틱 44 오버페인트 VN000D9NBKA 스니커즈",
-      "currentPrice": 83300,
-      "originalPrice": 83300,
+      "currentPrice": 57120,
+      "originalPrice": 57120,
       "discountRate": 0,
       "stockQuantity": 14,
       "soldOut": false,
       "stockStatus": "14개",
       "imageUrl": "https://shop-phinf.pstatic.net/20260922_180/1790062136863G9AM8_JPEG/40422409839779614_2029567499.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-28T21:16:53.378Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13710672061": {
       "id": "13710672061",
@@ -2850,15 +2850,15 @@
       "id": "13710647761",
       "url": "https://smartstore.naver.com/lottegm42/products/13710647761",
       "name": "[반스] 남여공용 클래식 슬립온 체커보드 VN000DAH1KP 스니커즈",
-      "currentPrice": 63200,
-      "originalPrice": 63200,
+      "currentPrice": 50560,
+      "originalPrice": 50560,
       "discountRate": 0,
-      "stockQuantity": 6,
+      "stockQuantity": 5,
       "soldOut": false,
-      "stockStatus": "6개",
+      "stockStatus": "5개",
       "imageUrl": "https://shop-phinf.pstatic.net/20260922_251/1790054655516rSAqU_JPEG/3483094549815993_1978719746.jpeg",
       "firstSeenAt": "2026-11-28T21:16:53.378Z",
-      "lastChangedAt": "2026-11-29T18:50:51.060Z"
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     },
     "13698368637": {
       "id": "13698368637",
@@ -2873,8 +2873,162 @@
       "imageUrl": "https://shop-phinf.pstatic.net/20260913_297/1789276193133CmibG_JPEG/123409128209077699_609004272.jpeg",
       "firstSeenAt": "2026-11-29T18:50:51.060Z",
       "lastChangedAt": "2026-11-29T18:50:51.060Z"
+    },
+    "13640167197": {
+      "id": "13640167197",
+      "url": "https://smartstore.naver.com/lottegm42/products/13640167197",
+      "name": "[반스] 남여공용 클래식 슬립온 검솔 VN000DAHFRN 스니커즈",
+      "currentPrice": 2500,
+      "originalPrice": 41400,
+      "discountRate": 94,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260622_220/1782111613197iOFRi_JPEG/14083234874776387_512468647.jpeg?type=f750_974",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "12321292933": {
+      "id": "12321292933",
+      "url": "https://smartstore.naver.com/lottegm42/products/12321292933",
+      "name": "[반스] 남여공용 MTE 어센틱 리이슈 44 솔트 워시 VN000CW2BL2 스니커즈",
+      "currentPrice": 2500,
+      "originalPrice": 42720,
+      "discountRate": 94,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20250829_226/1756459728117YP4s2_JPEG/41416313116758855_1301701731.jpeg?type=f750_974",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13580404606": {
+      "id": "13580404606",
+      "url": "https://smartstore.naver.com/lottegm42/products/13580404606",
+      "name": "[반스] 남여공용 클래식 슬립온 검솔 VN000DAHFRN 스니커즈",
+      "currentPrice": 41400,
+      "originalPrice": 41400,
+      "discountRate": 0,
+      "stockQuantity": 1,
+      "soldOut": false,
+      "stockStatus": "1개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260622_220/1782111613197iOFRi_JPEG/14083234874776387_512468647.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "12265256281": {
+      "id": "12265256281",
+      "url": "https://smartstore.naver.com/lottegm42/products/12265256281",
+      "name": "[반스] 남여공용 MTE 어센틱 리이슈 44 솔트 워시 VN000CW2BL2 스니커즈",
+      "currentPrice": 42720,
+      "originalPrice": 42720,
+      "discountRate": 0,
+      "stockQuantity": 28,
+      "soldOut": false,
+      "stockStatus": "28개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20250829_226/1756459728117YP4s2_JPEG/41416313116758855_1301701731.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13710636269": {
+      "id": "13710636269",
+      "url": "https://smartstore.naver.com/lottegm42/products/13710636269",
+      "name": "[반스] 남여공용 클래식 슬립온 체커보드 VN000DAHRDB 스니커즈",
+      "currentPrice": 50560,
+      "originalPrice": 50560,
+      "discountRate": 0,
+      "stockQuantity": 14,
+      "soldOut": false,
+      "stockStatus": "14개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260922_61/1790054262610ME8fw_JPEG/31435663411802186_609724355.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13703442941": {
+      "id": "13703442941",
+      "url": "https://smartstore.naver.com/lottegm42/products/13703442941",
+      "name": "[반스] 남여공용 프리미엄 어센틱 44 아카이브 VN000DB8CJI 스니커즈",
+      "currentPrice": 115000,
+      "originalPrice": 115000,
+      "discountRate": 0,
+      "stockQuantity": 7,
+      "soldOut": false,
+      "stockStatus": "7개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_239/17895502706279zWWy_JPEG/123683118370679470_980666162.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13703434504": {
+      "id": "13703434504",
+      "url": "https://smartstore.naver.com/lottegm42/products/13703434504",
+      "name": "[반스] 남여공용 프리미엄 어센틱 44 아카이브 VN000DB8CYK 스니커즈",
+      "currentPrice": 55200,
+      "originalPrice": 55200,
+      "discountRate": 0,
+      "stockQuantity": 6,
+      "soldOut": false,
+      "stockStatus": "6개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_68/1789549892249A3ynE_JPEG/20323840343627185_423266930.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13703421977": {
+      "id": "13703421977",
+      "url": "https://smartstore.naver.com/lottegm42/products/13703421977",
+      "name": "[반스] 남여공용 어센틱 사이드월 프린트 VN000Z74CCZ 스니커즈",
+      "currentPrice": 36000,
+      "originalPrice": 36000,
+      "discountRate": 0,
+      "stockQuantity": 10,
+      "soldOut": false,
+      "stockStatus": "10개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_262/1789549653651xYuPG_JPEG/125646841578575353_2051415224.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13703414181": {
+      "id": "13703414181",
+      "url": "https://smartstore.naver.com/lottegm42/products/13703414181",
+      "name": "[반스] 남여공용 어센틱 사이드월 프린트 VN000Z7410Z 스니커즈",
+      "currentPrice": 36000,
+      "originalPrice": 36000,
+      "discountRate": 0,
+      "stockQuantity": 8,
+      "soldOut": false,
+      "stockStatus": "8개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260916_289/1789549321038TbTTH_JPEG/31991513543717017_1367441342.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13701092725": {
+      "id": "13701092725",
+      "url": "https://smartstore.naver.com/lottegm42/products/13701092725",
+      "name": "[반스] 남여공용 프리미엄 어센틱 리이슈 44 VN000CQAOA8 스니커즈",
+      "currentPrice": 99000,
+      "originalPrice": 99000,
+      "discountRate": 0,
+      "stockQuantity": 12,
+      "soldOut": false,
+      "stockStatus": "12개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260915_69/1789443857227NbHJ1_JPEG/37998742070810498_1657866522.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
+    },
+    "13701083840": {
+      "id": "13701083840",
+      "url": "https://smartstore.naver.com/lottegm42/products/13701083840",
+      "name": "[반스] 남여공용 어센틱 스플래터 VN000D7YBMV 스니커즈",
+      "currentPrice": 48000,
+      "originalPrice": 48000,
+      "discountRate": 0,
+      "stockQuantity": 9,
+      "soldOut": false,
+      "stockStatus": "9개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260915_239/1789443545879k6N6J_JPEG/36184949964657356_1989250814.jpeg",
+      "firstSeenAt": "2026-12-04T16:08:17.873Z",
+      "lastChangedAt": "2026-12-04T16:08:17.873Z"
     }
   },
-  "lastErrorAt": "2026-12-04T07:21:43.783Z",
+  "lastErrorAt": "2026-12-04T16:08:18.119Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
