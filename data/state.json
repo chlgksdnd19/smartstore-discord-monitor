@@ -3069,8 +3069,36 @@
       "imageUrl": "https://shop-phinf.pstatic.net/20260525_250/17796884762805AJ92_JPEG/32402185407947507_1146555514.jpeg",
       "firstSeenAt": "2026-12-05T21:27:59.033Z",
       "lastChangedAt": "2026-12-05T21:27:59.033Z"
+    },
+    "13929524311": {
+      "id": "13929524311",
+      "url": "https://smartstore.naver.com/lottegm42/products/13929524311",
+      "name": "[반스] 남여공용 코어클래식 올드스쿨 VN000Z4FBA2 스니커즈",
+      "currentPrice": 95000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261206_231/1796545219605YwOGv_JPEG/51166957534500977_81305913.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-06T10:50:53.848Z",
+      "lastChangedAt": "2026-12-06T10:50:53.848Z"
+    },
+    "13929219788": {
+      "id": "13929219788",
+      "url": "https://smartstore.naver.com/lottegm42/products/13929219788",
+      "name": "[반스] 남여공용 뉴스쿨 블랙화이트 VN0011656BT 스니커즈",
+      "currentPrice": 105000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261206_62/1796534773662tjz6d_JPEG/52950002734017281_735846596.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-06T10:50:53.848Z",
+      "lastChangedAt": "2026-12-06T10:50:53.848Z"
     }
   },
-  "lastErrorAt": "2026-12-06T02:35:52.142Z",
+  "lastErrorAt": "2026-12-06T10:50:54.054Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
