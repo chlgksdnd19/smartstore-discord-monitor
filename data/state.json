@@ -3139,8 +3139,64 @@
       "imageUrl": "https://shop-phinf.pstatic.net/20261206_62/1796534773662tjz6d_JPEG/52950002734017281_735846596.jpg",
       "firstSeenAt": "2026-12-06T18:56:41.655Z",
       "lastChangedAt": "2026-12-06T18:56:41.655Z"
+    },
+    "13931375100": {
+      "id": "13931375100",
+      "url": "https://smartstore.naver.com/lottegm42/products/13931375100",
+      "name": "[반스] 키즈 올드스쿨 벨크로 레오파드 VN000CYAH85 스니커즈",
+      "currentPrice": 2500,
+      "originalPrice": 47200,
+      "discountRate": 95,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_160/1796610244600H0mgD_JPEG/17801660090306987_639563392.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-07T09:38:01.028Z",
+      "lastChangedAt": "2026-12-07T09:38:01.028Z"
+    },
+    "13931363700": {
+      "id": "13931363700",
+      "url": "https://smartstore.naver.com/lottegm42/products/13931363700",
+      "name": "[반스] 남여공용 클래식 슬립온 우븐 스웨이드 VN000DAHCCZ 스니커즈",
+      "currentPrice": 132000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_296/1796609784178aemwG_JPEG/51132825490422237_347394782.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-07T09:38:01.028Z",
+      "lastChangedAt": "2026-12-07T09:38:01.028Z"
+    },
+    "13931349610": {
+      "id": "13931349610",
+      "url": "https://smartstore.naver.com/lottegm42/products/13931349610",
+      "name": "[반스] 남여공용 코어클래식 올드스쿨 화이트 VN000Z4FW00 스니커즈",
+      "currentPrice": 95000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_78/1796609354183W6LWg_JPEG/22102684249067985_1999242930.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-07T09:38:01.028Z",
+      "lastChangedAt": "2026-12-07T09:38:01.028Z"
+    },
+    "13931340056": {
+      "id": "13931340056",
+      "url": "https://smartstore.naver.com/lottegm42/products/13931340056",
+      "name": "[반스] 남여공용 코어클래식 올드스쿨 블랙 VN000Z4FBKA 스니커즈",
+      "currentPrice": 95000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_279/1796608984786wK72C_JPEG/86962402766527954_842458150.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-07T09:38:01.028Z",
+      "lastChangedAt": "2026-12-07T09:38:01.028Z"
     }
   },
-  "lastErrorAt": "2026-12-07T00:59:10.599Z",
+  "lastErrorAt": "2026-12-07T09:38:01.182Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
