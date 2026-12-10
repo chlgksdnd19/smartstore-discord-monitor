@@ -3195,8 +3195,36 @@
       "imageUrl": "https://shop-phinf.pstatic.net/20261207_279/1796608984786wK72C_JPEG/86962402766527954_842458150.jpg?type=f640_webp",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-07T09:38:01.028Z"
+    },
+    "13939599722": {
+      "id": "13939599722",
+      "url": "https://smartstore.naver.com/lottegm42/products/13939599722",
+      "name": "[반스] 남여공용 스케이트 하프 캡 VN0A5FCDY28 스니커즈",
+      "currentPrice": 99000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261210_87/1796871597231yppFk_JPEG/72642503321787462_1909113859.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-10T07:57:15.804Z",
+      "lastChangedAt": "2026-12-10T07:57:15.804Z"
+    },
+    "13939590080": {
+      "id": "13939590080",
+      "url": "https://smartstore.naver.com/lottegm42/products/13939590080",
+      "name": "[반스] 남여공용 스케이트 하프 캡 VN0A5FCDBKA 스니커즈",
+      "currentPrice": 99000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261210_203/1796871210967mwHSq_JPEG/59336426080565541_319401871.jpg?type=f640_webp",
+      "firstSeenAt": "2026-12-10T07:57:15.804Z",
+      "lastChangedAt": "2026-12-10T07:57:15.804Z"
     }
   },
-  "lastErrorAt": "2026-12-09T18:48:11.650Z",
+  "lastErrorAt": "2026-12-10T07:57:15.963Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
