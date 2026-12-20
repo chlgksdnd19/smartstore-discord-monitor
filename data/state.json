@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "failureCount": 2,
+  "failureCount": 1,
   "heartbeatMonth": "2026-12",
   "products": {
     "13694259754": {
@@ -3421,6 +3421,6 @@
       "lastChangedAt": "2026-12-20T06:48:05.469Z"
     }
   },
-  "lastErrorAt": "2026-12-20T20:43:31.079Z",
-  "lastError": "Error: 스토어 페이지 HTTP 429"
+  "lastErrorAt": "2026-12-20T23:54:12.918Z",
+  "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
