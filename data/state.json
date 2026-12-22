@@ -1842,7 +1842,7 @@
       "id": "13834540569",
       "url": "https://smartstore.naver.com/lottegm42/products/13834540569",
       "name": "[반스] 남여공용 프리미엄 모크 로우 VN000Z3XDRB 스니커즈",
-      "currentPrice": 111200,
+      "currentPrice": 139000,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -1850,7 +1850,7 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20261027_269/179308114160569LLg_JPEG/57805697681237285_386978482.jpeg?type=f640_webp",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
-      "lastChangedAt": "2026-12-18T06:19:25.214Z"
+      "lastChangedAt": "2026-12-22T16:07:09.831Z"
     },
     "13834532781": {
       "id": "13834532781",
@@ -3477,6 +3477,6 @@
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     }
   },
-  "lastErrorAt": "2026-12-22T08:33:42.908Z",
+  "lastErrorAt": "2026-12-22T16:07:09.985Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
