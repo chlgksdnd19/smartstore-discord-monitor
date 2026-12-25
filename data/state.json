@@ -2053,14 +2053,14 @@
       "url": "https://smartstore.naver.com/lottegm42/products/13860338848",
       "name": "[반스] 남여공용 올드스쿨 검솔 VN000Z6TICA 스니커즈",
       "currentPrice": 2500,
-      "originalPrice": 35700,
-      "discountRate": 93,
+      "originalPrice": 40800,
+      "discountRate": 94,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20261108_16/1794111182772a8CYp_JPEG/48547195856309281_1359034549.jpeg?type=f640_webp",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
-      "lastChangedAt": "2026-12-11T16:20:59.785Z"
+      "lastChangedAt": "2026-12-25T06:37:55.799Z"
     },
     "13864819290": {
       "id": "13864819290",
@@ -3158,7 +3158,7 @@
       "id": "13931363700",
       "url": "https://smartstore.naver.com/lottegm42/products/13931363700",
       "name": "[반스] 남여공용 클래식 슬립온 우븐 스웨이드 VN000DAHCCZ 스니커즈",
-      "currentPrice": 118800,
+      "currentPrice": 132000,
       "originalPrice": null,
       "discountRate": null,
       "stockQuantity": null,
@@ -3166,7 +3166,7 @@
       "stockStatus": "판매 가능",
       "imageUrl": "https://shop-phinf.pstatic.net/20261207_296/1796609784178aemwG_JPEG/51132825490422237_347394782.jpg?type=f640_webp",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
-      "lastChangedAt": "2026-12-11T16:20:59.785Z"
+      "lastChangedAt": "2026-12-25T06:37:55.799Z"
     },
     "13931349610": {
       "id": "13931349610",
@@ -3477,6 +3477,6 @@
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     }
   },
-  "lastErrorAt": "2026-12-25T00:23:24.771Z",
+  "lastErrorAt": "2026-12-25T06:37:55.961Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
