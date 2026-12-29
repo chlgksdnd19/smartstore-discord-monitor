@@ -567,14 +567,14 @@
     "12309955192": {
       "id": "12309955192",
       "url": "https://smartstore.naver.com/lottegm42/products/12309955192",
-      "name": "네이버",
-      "currentPrice": null,
-      "originalPrice": null,
-      "discountRate": null,
+      "name": "[반스] 남여공용 어센틱 로우 프로 VN000D76RED 스니커즈 : 롯데광명 반스",
+      "currentPrice": 2500,
+      "originalPrice": 50000,
+      "discountRate": 95,
       "stockQuantity": null,
-      "soldOut": null,
-      "stockStatus": "확인 불가",
-      "imageUrl": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20250827_108/1756268112893yXR6Y_JPEG/10876929836848965_1847459009.jpeg?type=o1000",
       "firstSeenAt": "2026-08-03T04:47:18.823Z",
       "lastChangedAt": "2026-08-03T04:47:18.823Z"
     },
@@ -3477,6 +3477,6 @@
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     }
   },
-  "lastErrorAt": "2026-12-29T01:50:49.107Z",
+  "lastErrorAt": "2026-12-29T08:53:20.854Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
