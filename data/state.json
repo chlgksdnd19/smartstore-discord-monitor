@@ -3477,6 +3477,6 @@
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     }
   },
-  "lastErrorAt": "2026-12-28T18:10:38.816Z",
+  "lastErrorAt": "2026-12-29T01:50:49.107Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
