@@ -3150,7 +3150,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261207_160/1796610244600H0mgD_JPEG/17801660090306987_639563392.jpg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_160/1796610244600H0mgD_JPEG/17801660090306987_639563392.jpg?type=f155_200",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -3164,7 +3164,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261207_296/1796609784178aemwG_JPEG/51132825490422237_347394782.jpg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_296/1796609784178aemwG_JPEG/51132825490422237_347394782.jpg?type=f155_200",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-25T06:37:55.799Z"
     },
@@ -3178,7 +3178,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261207_78/1796609354183W6LWg_JPEG/22102684249067985_1999242930.jpg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_78/1796609354183W6LWg_JPEG/22102684249067985_1999242930.jpg?type=f155_200",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-07T09:38:01.028Z"
     },
@@ -3290,7 +3290,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261215_275/1797305549840tjY7k_JPEG/142217269637614963_1527971688.jpg?type=f750_974",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261215_275/1797305549840tjY7k_JPEG/142217269637614963_1527971688.jpg?type=f155_200",
       "firstSeenAt": "2026-12-15T15:38:27.922Z",
       "lastChangedAt": "2026-12-15T15:38:27.922Z"
     },
@@ -3925,6 +3925,6 @@
       "lastChangedAt": "2026-12-31T03:35:05.637Z"
     }
   },
-  "lastErrorAt": "2026-12-31T11:31:23.084Z",
+  "lastErrorAt": "2026-12-31T18:58:30.660Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
