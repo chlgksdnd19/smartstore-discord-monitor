@@ -1820,7 +1820,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_103/1793081713962r67iX_JPEG/127214527236916384_214710026.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_103/1793081713962r67iX_JPEG/127214527236916384_214710026.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     },
@@ -1834,7 +1834,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_177/1793081416035uryl6_JPEG/87195638949230857_2141392233.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_177/1793081416035uryl6_JPEG/87195638949230857_2141392233.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     },
@@ -1848,7 +1848,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_269/179308114160569LLg_JPEG/57805697681237285_386978482.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_269/179308114160569LLg_JPEG/57805697681237285_386978482.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-22T16:07:09.831Z"
     },
@@ -1862,7 +1862,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_257/17930808086707drc4_JPEG/56059336311945713_1217627426.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_257/17930808086707drc4_JPEG/56059336311945713_1217627426.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -1876,7 +1876,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_136/1793080358130hJqN0_JPEG/1225895110272784_1935614433.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_136/1793080358130hJqN0_JPEG/1225895110272784_1935614433.jpg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -1932,7 +1932,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261029_172/1793251641705OR9FR_JPEG/127384461822972550_1908415926.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261029_172/1793251641705OR9FR_JPEG/127384461822972550_1908415926.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-29T07:13:40.237Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -3839,8 +3839,92 @@
       "imageUrl": "https://shop-phinf.pstatic.net/20261207_279/1796608984786wK72C_JPEG/86962402766527954_842458150.jpg",
       "firstSeenAt": "2026-12-30T23:00:37.376Z",
       "lastChangedAt": "2026-12-30T23:00:37.376Z"
+    },
+    "13986799761": {
+      "id": "13986799761",
+      "url": "https://smartstore.naver.com/lottegm42/products/13986799761",
+      "name": "[반스] 남여공용 어센틱 폴카 닷 VN000Z3E028 스니커즈",
+      "currentPrice": 95000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261231_254/179868348034105WDr_JPEG/132816388901404841_384302773.JPEG?type=f750_974",
+      "firstSeenAt": "2026-12-31T03:35:05.637Z",
+      "lastChangedAt": "2026-12-31T03:35:05.637Z"
+    },
+    "13986790816": {
+      "id": "13986790816",
+      "url": "https://smartstore.naver.com/lottegm42/products/13986790816",
+      "name": "[반스] 남여공용 클래식 슬립온 폴카 닷 VN000D6Y028 스니커즈",
+      "currentPrice": 95000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261231_212/1798683169612tpvOH_JPEG/74258976737281958_373739064.JPEG?type=f750_974",
+      "firstSeenAt": "2026-12-31T03:35:05.637Z",
+      "lastChangedAt": "2026-12-31T03:35:05.637Z"
+    },
+    "13986779649": {
+      "id": "13986779649",
+      "url": "https://smartstore.naver.com/lottegm42/products/13986779649",
+      "name": "[반스] 남여공용 올드스쿨 레오파드 VN001176YY6 스니커즈",
+      "currentPrice": 105000,
+      "originalPrice": null,
+      "discountRate": null,
+      "stockQuantity": null,
+      "soldOut": false,
+      "stockStatus": "판매 가능",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261231_145/17986827400366wbmW_JPEG/55133143184561547_99498942.JPEG?type=f750_974",
+      "firstSeenAt": "2026-12-31T03:35:05.637Z",
+      "lastChangedAt": "2026-12-31T03:35:05.637Z"
+    },
+    "13924535892": {
+      "id": "13924535892",
+      "url": "https://smartstore.naver.com/lottegm42/products/13924535892",
+      "name": "[반스] 남여공용 어센틱 폴카 닷 VN000Z3E028 스니커즈",
+      "currentPrice": 95000,
+      "originalPrice": 95000,
+      "discountRate": 0,
+      "stockQuantity": 7,
+      "soldOut": false,
+      "stockStatus": "7개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261231_254/179868348034105WDr_JPEG/132816388901404841_384302773.JPEG",
+      "firstSeenAt": "2026-12-31T03:35:05.637Z",
+      "lastChangedAt": "2026-12-31T03:35:05.637Z"
+    },
+    "13924527012": {
+      "id": "13924527012",
+      "url": "https://smartstore.naver.com/lottegm42/products/13924527012",
+      "name": "[반스] 남여공용 클래식 슬립온 폴카 닷 VN000D6Y028 스니커즈",
+      "currentPrice": 95000,
+      "originalPrice": 95000,
+      "discountRate": 0,
+      "stockQuantity": 8,
+      "soldOut": false,
+      "stockStatus": "8개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261231_212/1798683169612tpvOH_JPEG/74258976737281958_373739064.JPEG",
+      "firstSeenAt": "2026-12-31T03:35:05.637Z",
+      "lastChangedAt": "2026-12-31T03:35:05.637Z"
+    },
+    "13924515884": {
+      "id": "13924515884",
+      "url": "https://smartstore.naver.com/lottegm42/products/13924515884",
+      "name": "[반스] 남여공용 올드스쿨 레오파드 VN001176YY6 스니커즈",
+      "currentPrice": 105000,
+      "originalPrice": 105000,
+      "discountRate": 0,
+      "stockQuantity": 7,
+      "soldOut": false,
+      "stockStatus": "7개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261231_145/17986827400366wbmW_JPEG/55133143184561547_99498942.JPEG",
+      "firstSeenAt": "2026-12-31T03:35:05.637Z",
+      "lastChangedAt": "2026-12-31T03:35:05.637Z"
     }
   },
-  "lastErrorAt": "2026-12-30T23:00:37.503Z",
+  "lastErrorAt": "2026-12-31T03:35:05.798Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
