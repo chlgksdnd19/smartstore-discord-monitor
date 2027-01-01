@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "failureCount": 1,
-  "heartbeatMonth": "2026-12",
+  "heartbeatMonth": "2027-01",
   "products": {
     "13694259754": {
       "id": "13694259754",
@@ -1820,7 +1820,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_103/1793081713962r67iX_JPEG/127214527236916384_214710026.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_103/1793081713962r67iX_JPEG/127214527236916384_214710026.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     },
@@ -1834,7 +1834,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_177/1793081416035uryl6_JPEG/87195638949230857_2141392233.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_177/1793081416035uryl6_JPEG/87195638949230857_2141392233.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-21T10:32:07.420Z"
     },
@@ -1848,7 +1848,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_269/179308114160569LLg_JPEG/57805697681237285_386978482.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_269/179308114160569LLg_JPEG/57805697681237285_386978482.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-22T16:07:09.831Z"
     },
@@ -1862,7 +1862,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_257/17930808086707drc4_JPEG/56059336311945713_1217627426.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_257/17930808086707drc4_JPEG/56059336311945713_1217627426.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -1876,7 +1876,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_136/1793080358130hJqN0_JPEG/1225895110272784_1935614433.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_136/1793080358130hJqN0_JPEG/1225895110272784_1935614433.jpg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -1904,7 +1904,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252404380qEvVk_JPEG/7962303137502928_1384370288.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252404380qEvVk_JPEG/7962303137502928_1384370288.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-29T07:13:40.237Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -1918,7 +1918,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252134388sd3a3_JPEG/121576957240757934_959985732.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261029_3/1793252134388sd3a3_JPEG/121576957240757934_959985732.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-29T07:13:40.237Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -1932,7 +1932,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261029_172/1793251641705OR9FR_JPEG/127384461822972550_1908415926.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261029_172/1793251641705OR9FR_JPEG/127384461822972550_1908415926.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-29T07:13:40.237Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -2016,7 +2016,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_293/1794112912554uH363_JPEG/74098271549728869_1910338706.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_293/1794112912554uH363_JPEG/74098271549728869_1910338706.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-11-08T09:12:52.497Z"
     },
@@ -2030,7 +2030,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_231/1794112490265dCFSb_JPEG/128245392404105227_193715980.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_231/1794112490265dCFSb_JPEG/128245392404105227_193715980.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-11-08T09:12:52.497Z"
     },
@@ -2044,7 +2044,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_6/1794111638584xHlRr_JPEG/45684275681267741_1486887255.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_6/1794111638584xHlRr_JPEG/45684275681267741_1486887255.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-11-08T09:12:52.497Z"
     },
@@ -2058,7 +2058,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261108_16/1794111182772a8CYp_JPEG/48547195856309281_1359034549.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261108_16/1794111182772a8CYp_JPEG/48547195856309281_1359034549.jpeg?type=f750_974",
       "firstSeenAt": "2026-11-08T09:12:52.497Z",
       "lastChangedAt": "2026-12-25T06:37:55.799Z"
     },
@@ -2072,7 +2072,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_170/1794298875244kWjY9_JPEG/74876429890869379_1442835355.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_170/1794298875244kWjY9_JPEG/74876429890869379_1442835355.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -2086,7 +2086,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_5/1794298474944KD58J_JPEG/26270096619135837_827074454.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_5/1794298474944KD58J_JPEG/26270096619135837_827074454.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -2100,7 +2100,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_290/17942981900529YORW_JPEG/15658641139448674_975045959.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_290/17942981900529YORW_JPEG/15658641139448674_975045959.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -2114,7 +2114,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261110_196/1794298021470o0dvm_JPEG/23338592231801567_1200201673.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261110_196/1794298021470o0dvm_JPEG/23338592231801567_1200201673.jpg?type=f750_974",
       "firstSeenAt": "2026-11-10T11:51:44.892Z",
       "lastChangedAt": "2026-11-10T11:51:44.892Z"
     },
@@ -3080,7 +3080,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261206_231/1796545219605YwOGv_JPEG/51166957534500977_81305913.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261206_231/1796545219605YwOGv_JPEG/51166957534500977_81305913.jpg?type=f750_974",
       "firstSeenAt": "2026-12-06T10:50:53.848Z",
       "lastChangedAt": "2026-12-06T10:50:53.848Z"
     },
@@ -3094,7 +3094,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261206_62/1796534773662tjz6d_JPEG/52950002734017281_735846596.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261206_62/1796534773662tjz6d_JPEG/52950002734017281_735846596.jpg?type=f750_974",
       "firstSeenAt": "2026-12-06T10:50:53.848Z",
       "lastChangedAt": "2026-12-06T10:50:53.848Z"
     },
@@ -3150,7 +3150,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261207_160/1796610244600H0mgD_JPEG/17801660090306987_639563392.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_160/1796610244600H0mgD_JPEG/17801660090306987_639563392.jpg?type=f750_974",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -3164,7 +3164,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261207_296/1796609784178aemwG_JPEG/51132825490422237_347394782.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_296/1796609784178aemwG_JPEG/51132825490422237_347394782.jpg?type=f750_974",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-25T06:37:55.799Z"
     },
@@ -3178,7 +3178,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261207_78/1796609354183W6LWg_JPEG/22102684249067985_1999242930.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_78/1796609354183W6LWg_JPEG/22102684249067985_1999242930.jpg?type=f750_974",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-07T09:38:01.028Z"
     },
@@ -3192,7 +3192,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261207_279/1796608984786wK72C_JPEG/86962402766527954_842458150.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261207_279/1796608984786wK72C_JPEG/86962402766527954_842458150.jpg?type=f750_974",
       "firstSeenAt": "2026-12-07T09:38:01.028Z",
       "lastChangedAt": "2026-12-07T09:38:01.028Z"
     },
@@ -3290,7 +3290,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261215_275/1797305549840tjY7k_JPEG/142217269637614963_1527971688.jpg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261215_275/1797305549840tjY7k_JPEG/142217269637614963_1527971688.jpg?type=f750_974",
       "firstSeenAt": "2026-12-15T15:38:27.922Z",
       "lastChangedAt": "2026-12-15T15:38:27.922Z"
     },
@@ -3925,6 +3925,6 @@
       "lastChangedAt": "2026-12-31T03:35:05.637Z"
     }
   },
-  "lastErrorAt": "2026-12-31T18:58:30.660Z",
+  "lastErrorAt": "2027-01-01T00:07:12.552Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
