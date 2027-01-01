@@ -204,15 +204,15 @@
       "id": "13690742055",
       "url": "https://smartstore.naver.com/lottegm42/products/13690742055",
       "name": "[반스] 남여공용 코어클래식 어센틱 VN000EE3NVY 스니커즈",
-      "currentPrice": 69000,
-      "originalPrice": null,
-      "discountRate": null,
+      "currentPrice": 2500,
+      "originalPrice": 44160,
+      "discountRate": 94,
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20260801_100/1785554961351J9HMz_JPEG/130899552934077791_758316937.jpeg?type=f750_750",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260801_197/1785554925711rtTws_JPEG/17711268839243995_1101745885.jpeg?type=f750_974",
       "firstSeenAt": "2026-08-03T04:47:18.823Z",
-      "lastChangedAt": "2026-08-03T04:47:18.823Z"
+      "lastChangedAt": "2027-01-01T21:46:35.644Z"
     },
     "13690692371": {
       "id": "13690692371",
@@ -1778,7 +1778,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261025_258/17929103976702Cjsg_JPEG/1055934649792067_1219722203.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261025_258/17929103976702Cjsg_JPEG/1055934649792067_1219722203.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-25T09:25:31.191Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -1806,7 +1806,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_18/17930790619718mRAv_JPEG/56057589573396618_1839315539.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_18/17930790619718mRAv_JPEG/56057589573396618_1839315539.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T05:40:40.078Z",
       "lastChangedAt": "2026-12-30T23:00:37.376Z"
     },
@@ -1890,7 +1890,7 @@
       "stockQuantity": null,
       "soldOut": false,
       "stockStatus": "판매 가능",
-      "imageUrl": "https://shop-phinf.pstatic.net/20261027_197/1793079497288mq2OL_JPEG/7316092381146646_1725998566.jpeg?type=f155_200",
+      "imageUrl": "https://shop-phinf.pstatic.net/20261027_197/1793079497288mq2OL_JPEG/7316092381146646_1725998566.jpeg?type=f750_974",
       "firstSeenAt": "2026-10-27T11:00:40.554Z",
       "lastChangedAt": "2026-12-18T06:19:25.214Z"
     },
@@ -3923,8 +3923,22 @@
       "imageUrl": "https://shop-phinf.pstatic.net/20261231_145/17986827400366wbmW_JPEG/55133143184561547_99498942.JPEG",
       "firstSeenAt": "2026-12-31T03:35:05.637Z",
       "lastChangedAt": "2026-12-31T03:35:05.637Z"
+    },
+    "13630502656": {
+      "id": "13630502656",
+      "url": "https://smartstore.naver.com/lottegm42/products/13630502656",
+      "name": "[반스] 남여공용 코어클래식 어센틱 VN000EE3NVY 스니커즈",
+      "currentPrice": 44160,
+      "originalPrice": 44160,
+      "discountRate": 0,
+      "stockQuantity": 13,
+      "soldOut": false,
+      "stockStatus": "13개",
+      "imageUrl": "https://shop-phinf.pstatic.net/20260801_197/1785554925711rtTws_JPEG/17711268839243995_1101745885.jpeg",
+      "firstSeenAt": "2027-01-01T21:46:35.644Z",
+      "lastChangedAt": "2027-01-01T21:46:35.644Z"
     }
   },
-  "lastErrorAt": "2027-01-01T15:25:14.662Z",
+  "lastErrorAt": "2027-01-01T21:46:35.791Z",
   "lastError": "Error: Discord Webhook 전송 실패 (404): {\"message\": \"Unknown Webhook\", \"code\": 10015}"
 }
